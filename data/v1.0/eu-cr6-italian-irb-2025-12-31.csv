@@ -1,0 +1,420 @@
+bank_id,bank_name,reference_date,exposure_class,approach,pd_band,ead_eur_m,pd,lgd,rwea_eur_m,el_eur_m,ccf,offbs_pre_ccf_eur_m,maturity_years,corrected_field,declared_value,source,dataset_version
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Other,A-IRB,0.00 to <0.15,954,0.0010587,0.3755181,154,0,0.3439732,1514,2.7291358,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Other,A-IRB,0.15 to <0.25,1683,0.0017892,0.3780803,388,1,0.2901927,3280,1.7194018,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Other,A-IRB,0.25 to <0.50,6150,0.0036466,0.3724381,2248,9,0.2761282,10763,2.2539587,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Other,A-IRB,0.50 to <0.75,5601,0.0057147,0.3732809,2495,12,0.2687229,7017,1.8144927,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Other,A-IRB,0.75 to <2.50,18859,0.0140845,0.371016,12191,99,0.264199,14750,2.0315556,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Other,A-IRB,2.50 to <10.00,9360,0.0531077,0.3683441,8888,186,0.2711969,5709,2.339472,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Other,A-IRB,10.00 to <100.00,1520,0.1988552,0.3803207,2300,117,0.3121538,476,2.428768,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Other,A-IRB,100.00 (Default),3246,1,0.6512688,1342,2010,0.3396043,651,2.1565566,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Specialised lending,A-IRB,0.00 to <0.15,136,0.0006455,0.1584798,9,0,,0,2.2149536,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Specialised lending,A-IRB,0.15 to <0.25,1644,0.0021873,0.2404614,489,1,0.3746072,1104,4.2722269,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Specialised lending,A-IRB,0.25 to <0.50,3551,0.003508,0.1883369,1038,2,0.3774596,1730,3.7497598,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Specialised lending,A-IRB,0.50 to <0.75,3836,0.0054095,0.2322038,1552,5,0.3778445,3781,3.714084,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Specialised lending,A-IRB,0.75 to <2.50,4633,0.0143743,0.2205801,2337,15,0.4207726,2081,3.1834523,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Specialised lending,A-IRB,2.50 to <10.00,1254,0.0572486,0.2631423,994,19,0.394066,653,1.9934597,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Specialised lending,A-IRB,10.00 to <100.00,185,0.3094665,0.4062983,340,23,0.3863002,43,2.539682,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Specialised lending,A-IRB,100.00 (Default),247,1,0.5977919,168,134,0.4418656,11,2.6567878,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Purchased receivables,A-IRB,0.00 to <0.15,22,0.0010198,0.3762679,2,0,,,0.1836587,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Purchased receivables,A-IRB,0.15 to <0.25,79,0.0018766,0.3593274,11,0,,,0.2170259,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Purchased receivables,A-IRB,0.25 to <0.50,746,0.0033449,0.3730771,186,1,,,0.2085151,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Purchased receivables,A-IRB,0.50 to <0.75,454,0.0057518,0.3257721,137,1,,,0.1945032,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Purchased receivables,A-IRB,0.75 to <2.50,1018,0.0139986,0.3205724,467,4,,0,0.2410298,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Purchased receivables,A-IRB,2.50 to <10.00,531,0.0528651,0.2798864,342,8,,,0.2421428,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Purchased receivables,A-IRB,10.00 to <100.00,29,0.1897144,0.2866191,31,2,,,0.2476971,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Purchased receivables,A-IRB,100.00 (Default),128,1,0.828,25,104,,,0.6630136,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Other,F-IRB,0.00 to <0.15,3321,0.0005629,0.3992023,533,1,0.2589449,7938,1.9785786,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Other,F-IRB,0.15 to <0.25,31956,0.0019384,0.3901653,11732,25,0.217674,46837,2.3693588,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Other,F-IRB,0.25 to <0.50,25003,0.0030441,0.3960884,12233,30,0.2355014,40894,2.5798179,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Other,F-IRB,0.50 to <0.75,10809,0.0051571,0.3976478,6403,22,0.1896193,17420,2.2218846,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Other,F-IRB,0.75 to <2.50,14634,0.0115493,0.3965163,11589,67,0.2295905,18657,2.162198,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Other,F-IRB,2.50 to <10.00,3074,0.0424361,0.3954109,3606,52,0.3143382,3367,1.98596,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Other,F-IRB,10.00 to <100.00,722,0.210094,0.3953733,1470,61,0.3918642,591,1.8570099,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Corporates - Other,F-IRB,100.00 (Default),671,1,0.3957326,,266,0.3033248,872,1.2800302,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.00 to <0.15,62416,0.0008381,0.2424312,3129,13,0.4002664,369,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.15 to <0.25,6834,0.0019047,0.2329358,615,3,0.4134738,24,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.25 to <0.50,22585,0.003419,0.2353568,3132,18,0.3993464,114,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.50 to <0.75,10249,0.0069514,0.2354129,2354,17,0.4008032,77,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.75 to <2.50,8246,0.0134561,0.2262881,2752,25,0.4121784,52,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Secured by residential real estate,A-IRB,2.50 to <10.00,4587,0.0335768,0.2212779,2513,34,0.3980969,44,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Secured by residential real estate,A-IRB,10.00 to <100.00,2349,0.2115636,0.2291129,2624,115,0.4078811,16,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Secured by residential real estate,A-IRB,100.00 (Default),1053,1,0.4089811,538,387,0.4241647,3,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.00 to <0.15,47,0.0010916,0.5036315,1,0,0.2128538,88,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.25 to <0.50,23,0.003262,0.5039542,2,0,0.1822757,40,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.50 to <0.75,8,0.006167,0.5073474,1,0,0.1998534,9,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.75 to <2.50,7,0.013055,0.5066912,2,0,0.2164944,4,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,2.50 to <10.00,6,0.0399453,0.5072282,3,0,0.2535263,2,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,10.00 to <100.00,3,0.2878042,0.5269618,4,1,0.6762686,1,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,100.00 (Default),2,1,0.6115,7,1,,0,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Other,A-IRB,0.00 to <0.15,12346,0.0008504,0.3701918,920,4,0.7470404,6431,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Other,A-IRB,0.15 to <0.25,2537,0.0020394,0.3613935,343,2,0.698467,1031,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Other,A-IRB,0.25 to <0.50,7906,0.003698,0.3675399,1631,11,0.6821084,2539,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Other,A-IRB,0.50 to <0.75,3192,0.0069588,0.3763936,969,8,0.6149241,852,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Other,A-IRB,0.75 to <2.50,6140,0.0153468,0.363042,2325,33,0.5972781,1555,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Other,A-IRB,2.50 to <10.00,3593,0.0474361,0.3604674,1763,60,0.6438411,537,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Other,A-IRB,10.00 to <100.00,2010,0.2469582,0.358449,1446,178,0.6400621,285,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Other,A-IRB,100.00 (Default),2017,1,0.6563678,632,1267,0.5951631,76,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Purchased receivables,A-IRB,0.00 to <0.15,32,0.0009241,0.5757601,4,0,,,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Purchased receivables,A-IRB,0.15 to <0.25,9,0.0021992,0.5400256,2,0,,,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Purchased receivables,A-IRB,0.25 to <0.50,141,0.0034811,0.6547855,50,1,,,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Purchased receivables,A-IRB,0.50 to <0.75,10,0.0070613,0.4681538,3,0,,,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Purchased receivables,A-IRB,0.75 to <2.50,114,0.0145846,0.6204315,76,1,,,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Purchased receivables,A-IRB,2.50 to <10.00,32,0.0508643,0.6282325,28,1,,,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Purchased receivables,A-IRB,10.00 to <100.00,4,0.2590499,0.5298725,3,0,,,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+ISP,Intesa Sanpaolo,2025-12-31,Retail - Purchased receivables,A-IRB,100.00 (Default),11,1,0.892,1,10,,,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Other,A-IRB,0.00 to <0.15,8483.354418,0.0009113,0.2120802,939.343711,1.565552,0.2914591,7216.397719,2.4008269,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Other,A-IRB,0.15 to <0.25,6988.987437,0.001991,0.2030704,1134.833583,2.838202,0.1514539,9113.061528,2.3472044,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Other,A-IRB,0.25 to <0.50,16252.179598,0.0036263,0.1890895,3375.133215,11.317309,0.1894225,11989.463607,2.3646543,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Other,A-IRB,0.50 to <0.75,8739.405065,0.0062387,0.228156,2705.974838,12.398081,0.1640024,7387.105351,2.2734863,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Other,A-IRB,0.75 to <2.50,22010.038114,0.014296,0.2593892,10515.375352,83.657951,0.2344446,15650.258227,2.2650042,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Other,A-IRB,2.50 to <10.00,11623.687116,0.0465676,0.3377233,9850.286106,184.005259,0.2553638,7179.12129,2.0708541,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Other,A-IRB,10.00 to <100.00,2805.508157,0.1934523,0.3072243,3300.696313,164.45887,0.4350148,1109.76021,2.2032548,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Other,A-IRB,100.00 (Default),3750.762138,1,0.5142525,2366.532983,1739.512827,0.2369,1276.273266,1.9830197,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Specialised lending,A-IRB,0.00 to <0.15,2473.355629,0.0010028,0.2061682,321.142121,0.529621,0.3925979,909.780295,3.1750211,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Specialised lending,A-IRB,0.15 to <0.25,3241.614686,0.0019827,0.2223732,593.098688,1.44188,0.3761833,1229.259844,2.9081625,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Specialised lending,A-IRB,0.25 to <0.50,3097.391784,0.0034846,0.219942,733.129622,2.391595,0.3082238,1546.60296,3.1887764,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Specialised lending,A-IRB,0.50 to <0.75,829.751753,0.0059405,0.2499107,291.357008,1.228748,0.2328675,622.051172,2.6038089,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Specialised lending,A-IRB,0.75 to <2.50,2286.754181,0.0123118,0.2455876,970.801809,7.027905,0.378129,1801.154777,2.8582078,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Specialised lending,A-IRB,2.50 to <10.00,659.624761,0.0403696,0.2577724,355.107967,7.17383,0.3970298,406.090228,2.4569313,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Specialised lending,A-IRB,10.00 to <100.00,10.950045,0.1771112,0.4813411,25.759487,1.198224,,0,3.0483518,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Specialised lending,A-IRB,100.00 (Default),398.69994,1,0.5965448,179.920455,223.448895,0.3600673,402.517597,2.6104015,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Purchased receivables,A-IRB,0.00 to <0.15,39.89682,0.0009291,0.25,5.889439,0.009459,,33.282835,2.501726,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Purchased receivables,A-IRB,0.15 to <0.25,22.190739,0.0021407,0.2246448,4.3641,0.010628,0.5632165,6.165112,2.5017181,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Purchased receivables,A-IRB,0.25 to <0.50,25.328405,0.0036655,0.2577308,7.604674,0.024909,0.2003815,18.18248,2.5017238,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Purchased receivables,A-IRB,0.50 to <0.75,37.832165,0.0065562,0.2659248,14.541519,0.063881,0.2318766,18.486413,2.5017081,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Purchased receivables,A-IRB,0.75 to <2.50,88.202625,0.0126883,0.2563479,46.797202,0.290924,0.3278756,38.714299,2.5017222,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Purchased receivables,A-IRB,2.50 to <10.00,81.416013,0.0388837,0.2519321,56.926793,0.778116,0.0990654,31.168486,2.5017244,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Purchased receivables,A-IRB,10.00 to <100.00,11.847007,0.1807316,0.2704862,10.674983,0.58588,1.2115285,2.154839,2.501726,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Purchased receivables,A-IRB,100.00 (Default),8.471464,1,0.2870274,2.856124,2.203049,1.4058356,0.355846,2.5017002,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Other,F-IRB,0.00 to <0.15,53447.422544,0.0006942,0.3778287,10317.604411,13.993229,0.2287426,108318.258643,2.3354053,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Other,F-IRB,0.15 to <0.25,12156.667731,0.0019263,0.3983211,4523.059288,9.303145,0.1739917,21747.938138,2.3413159,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Other,F-IRB,0.25 to <0.50,14685.638196,0.0034346,0.342017,6927.881472,17.632248,0.1686183,15367.995859,2.8036173,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Other,F-IRB,0.50 to <0.75,5255.675711,0.0060236,0.3787312,3094.254688,12.128851,0.1478682,7640.579796,2.0684076,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Other,F-IRB,0.75 to <2.50,8559.525255,0.0137715,0.3412055,6511.163341,41.150816,0.1324681,10875.584752,2.475702,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Other,F-IRB,2.50 to <10.00,5161.15996,0.0462095,0.3802972,6074.642708,91.594153,0.1474073,6695.696747,2.0869301,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Other,F-IRB,10.00 to <100.00,1197.683192,0.279441,0.3809991,2191.519122,128.831114,0.0998253,1950.206593,1.5843786,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Other,F-IRB,100.00 (Default),2157.916628,1,0.3855065,,831.883281,0.1285491,1163.488694,2.0371631,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Specialised lending,F-IRB,0.25 to <0.50,7.015206,0.0036812,0.4,2.831097,0.010954,,,1.0006849,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Purchased receivables,F-IRB,0.00 to <0.15,3808.751043,0.0007742,0.4,349.454789,1.165206,0.0014476,3256.250689,0.2704526,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Purchased receivables,F-IRB,0.15 to <0.25,611.812215,0.001903,0.4016708,122.332826,0.468489,0.0219894,631.186846,0.2692439,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Purchased receivables,F-IRB,0.25 to <0.50,523.214698,0.0032092,0.4000879,154.087473,0.677732,,477.36577,0.2632362,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Purchased receivables,F-IRB,0.50 to <0.75,342.388344,0.0057846,0.403766,146.674852,0.803413,,185.302205,0.2497902,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Purchased receivables,F-IRB,0.75 to <2.50,199.744158,0.015067,0.4,134.40217,1.181519,,151.522805,0.2890489,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Purchased receivables,F-IRB,2.50 to <10.00,82.635141,0.0613335,0.4001823,96.575774,1.992047,,69.970659,0.312528,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Purchased receivables,F-IRB,10.00 to <100.00,6.176499,0.2607175,0.4,12.393219,0.646601,,35.04322,0.4099191,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Corporates - Purchased receivables,F-IRB,100.00 (Default),17.838208,1,0.3984728,,7.108045,,1.456753,0.2916074,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.00 to <0.15,17636.040099,0.000827,0.186175,678.357295,2.789721,0.4507801,196.66416,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.15 to <0.25,9785.579231,0.0019966,0.1992267,781.930676,3.899367,0.4681444,65.669677,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.25 to <0.50,16845.40349,0.0035437,0.2054256,2120.018542,12.382863,0.7532724,109.974009,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.50 to <0.75,8269.051341,0.0061235,0.222195,1657.642765,11.349652,0.803724,58.741888,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.75 to <2.50,14620.16278,0.0140576,0.2255116,5045.373167,45.860551,0.9048768,170.012731,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Secured by residential real estate,A-IRB,2.50 to <10.00,4067.713585,0.047199,0.2337932,2949.607959,45.566181,0.7043131,124.983869,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Secured by residential real estate,A-IRB,10.00 to <100.00,1760.189806,0.2529198,0.2539048,2364.928988,114.66947,1.4008936,8.904087,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Secured by residential real estate,A-IRB,100.00 (Default),926.199516,1,0.4537094,851.886682,352.077566,1.9194379,5.530314,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.00 to <0.15,2016.382994,0.0007554,0.8632716,78.99936,1.256914,0.5743969,3340.920328,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.15 to <0.25,300.976054,0.0019589,0.6462,20.317271,0.379221,0.481207,521.881434,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.25 to <0.50,587.219568,0.0037934,0.5724208,60.177648,1.273872,0.4161674,1163.968091,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.50 to <0.75,605.482596,0.0059977,0.5426426,84.866073,1.96671,0.388769,1339.528512,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.75 to <2.50,442.735254,0.0126179,0.574544,115.884839,3.241774,0.3948379,609.468104,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,2.50 to <10.00,129.467413,0.0451286,0.6454023,89.512606,3.603775,0.8802423,63.828898,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,10.00 to <100.00,53.806522,0.2490522,0.6854606,89.904314,8.502221,1.1947404,14.132516,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,100.00 (Default),134.260147,1,0.8414335,183.52865,98.289015,0.1522714,5.890079,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Other,A-IRB,0.00 to <0.15,5954.617382,0.0007648,0.3876205,444.902409,1.747398,0.3187446,4653.767466,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Other,A-IRB,0.15 to <0.25,2346.249999,0.0019878,0.3820985,346.953834,1.790678,0.21884,1641.285916,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Other,A-IRB,0.25 to <0.50,4957.506092,0.0036587,0.3823954,1086.369745,6.971762,0.2247693,2313.169755,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Other,A-IRB,0.50 to <0.75,3301.365926,0.0062472,0.3858567,990.977089,7.950654,0.2287779,1253.787455,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Other,A-IRB,0.75 to <2.50,11856.137308,0.0148105,0.3976628,5231.385675,69.633514,0.2384926,2773.111795,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Other,A-IRB,2.50 to <10.00,6427.631275,0.0465908,0.4314035,3831.656932,129.360545,0.2528446,1317.305857,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Other,A-IRB,10.00 to <100.00,2171.614283,0.2631252,0.4319464,1903.515827,247.89179,0.2950348,302.213114,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+UCG,UniCredit,2025-12-31,Retail - Other,A-IRB,100.00 (Default),1291.83179,1,0.706584,825.592431,846.740644,0.089971,94.162043,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Other,A-IRB,0.00 to <0.15,3993.829167,0.0008,0.3929,647.794226,1.24978,0.137,6668.638832,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Other,A-IRB,0.15 to <0.25,1731.562125,0.0018,0.3713,386.751158,1.125464,0.1492,1091.488751,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Other,A-IRB,0.25 to <0.50,3626.608002,0.0034,0.364,1258.245608,4.404081,0.1778,3407.984687,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Other,A-IRB,0.50 to <0.75,2173.792361,0.0063,0.3818,966.855857,5.167502,0.1404,1078.531106,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Other,A-IRB,0.75 to <2.50,4277.106439,0.0127,0.3813,2938.043429,20.642684,0.1568,2809.56302,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Other,A-IRB,2.50 to <10.00,2227.867125,0.045,0.3826,2277.494059,37.945341,0.181,898.307396,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Other,A-IRB,10.00 to <100.00,734.781783,0.2984,0.3711,1025.263766,79.912893,0.2264,165.243516,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Other,A-IRB,100.00 (Default),939.756813,1,0.5646,529.37442,488.250613,0.4427,319.042532,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Specialised lending,A-IRB,0.00 to <0.15,32.977506,0.0012,0.2329,4.007509,0.008822,0.3508,0.5,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Specialised lending,A-IRB,0.15 to <0.25,5.991491,0.0019,0.3123,1.178906,0.003515,0.4317,0.635,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Specialised lending,A-IRB,0.25 to <0.50,18.948931,0.0031,0.2686,5.323373,0.015556,0.0167,12.649346,4,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Specialised lending,A-IRB,0.50 to <0.75,34.388645,0.0063,0.3356,16.208613,0.071906,0.4904,1.285653,4,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Specialised lending,A-IRB,0.75 to <2.50,47.793961,0.0142,0.3389,32.683419,0.230773,0.0261,3.293148,4,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Specialised lending,A-IRB,2.50 to <10.00,46.655168,0.0433,0.419,48.064208,0.839197,0.4959,0.009385,4,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Specialised lending,A-IRB,10.00 to <100.00,5.753116,0.3121,0.2609,5.341496,0.449639,0.5,0.037038,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Specialised lending,A-IRB,100.00 (Default),18.118029,1,0.4889,15.93976,7.582259,0.4,0.033438,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Purchased receivables,A-IRB,0.00 to <0.15,21.801177,0.001,0.2525,1.726848,0.005625,,,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Purchased receivables,A-IRB,0.15 to <0.25,2.261556,0.0016,0.2518,0.213956,0.000881,,,1,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Purchased receivables,A-IRB,0.25 to <0.50,16.74937,0.0032,0.2633,3.803165,0.014036,,,1,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Purchased receivables,A-IRB,0.50 to <0.75,2.176113,0.006,0.4472,0.924014,0.005877,,,1,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Purchased receivables,A-IRB,0.75 to <2.50,31.462454,0.0096,0.3396,15.210154,0.100791,,,1,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Purchased receivables,A-IRB,2.50 to <10.00,5.99642,0.062,0.25,4.747326,0.092971,,,1,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Purchased receivables,A-IRB,10.00 to <100.00,0.013156,0.2358,0.25,0.012714,0.000775,,,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Other,F-IRB,0.00 to <0.15,3006.617395,0.0006,0.401,597.429102,0.706851,0.1674,5002.123196,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Other,F-IRB,0.15 to <0.25,5469.876665,0.0016,0.4022,2070.25116,3.549237,0.1764,8160.064148,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Other,F-IRB,0.25 to <0.50,3292.642405,0.0044,0.3985,2074.143098,5.736641,0.1851,5142.285536,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Other,F-IRB,0.50 to <0.75,106.009246,0.0061,0.3914,72.972914,0.253488,0.0784,88.166823,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Other,F-IRB,0.75 to <2.50,1876.671263,0.0132,0.399,1693.055271,9.858505,0.1624,1663.373471,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Other,F-IRB,2.50 to <10.00,328.720725,0.0486,0.4077,454.055263,6.500652,0.2229,251.060627,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Other,F-IRB,10.00 to <100.00,153.497151,0.2021,0.3869,298.589773,12.026259,0.3263,53.710877,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Other,F-IRB,100.00 (Default),160.983937,1,0.3987,,64.184763,0.5911,106.610666,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Purchased receivables,F-IRB,0.00 to <0.15,101.18044,0.0006,0.4,6.582601,0.024578,,,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Purchased receivables,F-IRB,0.15 to <0.25,324.627789,0.0016,0.4,74.301931,0.209436,,,1,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Purchased receivables,F-IRB,0.25 to <0.50,99.683418,0.0043,0.4,36.540032,0.171411,,,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Purchased receivables,F-IRB,0.75 to <2.50,38.303614,0.0168,0.4,27.650807,0.257595,,,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Corporates - Purchased receivables,F-IRB,2.50 to <10.00,5.704665,0.0675,0.4,7.973772,0.15405,,,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.00 to <0.15,12689.325576,0.0011,0.2353,773.396786,3.399583,0.2474,4.834838,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.15 to <0.25,4937.603935,0.0019,0.2371,441.33897,2.179071,0.3646,3.085277,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.25 to <0.50,3048.202286,0.0037,0.2337,441.85443,2.646755,0.274,2.291965,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.50 to <0.75,2790.814185,0.0061,0.2339,572.458393,3.970769,0.3399,5.776015,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.75 to <2.50,1701.938592,0.0149,0.2429,638.948233,6.167927,0.2221,10.404886,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Secured by residential real estate,A-IRB,2.50 to <10.00,515.097717,0.0534,0.2635,430.394918,7.07119,0.4,0.192805,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Secured by residential real estate,A-IRB,10.00 to <100.00,510.524491,0.2024,0.2249,579.755214,23.437228,0.3999,0.265244,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Secured by residential real estate,A-IRB,100.00 (Default),308.898293,1,0.3754,109.000563,107.24329,0.051,0.170244,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.00 to <0.15,85.609465,0.0012,0.6322,3.738631,0.063946,0.242,240.414819,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.15 to <0.25,25.131324,0.0019,0.6504,1.636762,0.030252,0.3215,49.525054,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.25 to <0.50,42.181762,0.0037,0.6933,5.134358,0.108194,0.3652,73.533391,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.50 to <0.75,58.628175,0.006,0.6897,10.389875,0.24179,0.3685,91.721459,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.75 to <2.50,87.124256,0.0154,0.6578,29.776182,0.87857,0.333,94.445368,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,2.50 to <10.00,9.0559,0.0544,0.6463,7.527013,0.318615,0.3326,4.851404,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,10.00 to <100.00,7.501411,0.1718,0.6396,11.219163,0.812509,0.3503,2.787367,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,100.00 (Default),2.18466,1,0.7421,1.006641,1.540742,0.3697,0.44568,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Other,A-IRB,0.00 to <0.15,2406.166665,0.0009,0.3863,158.432431,0.782023,0.1259,4404.11797,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Other,A-IRB,0.15 to <0.25,1614.772237,0.0022,0.3822,201.802761,1.330197,0.1323,1874.825176,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Other,A-IRB,0.25 to <0.50,1635.697806,0.0039,0.3848,301.473784,2.453668,0.144,1509.537294,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Other,A-IRB,0.50 to <0.75,1609.194439,0.0068,0.387,409.457028,4.247658,0.1484,1124.823296,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Other,A-IRB,0.75 to <2.50,1612.281567,0.0158,0.393,586.419907,10.017966,0.212,827.009608,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Other,A-IRB,2.50 to <10.00,689.441857,0.0522,0.3927,308.16174,14.022568,0.2114,309.74548,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Other,A-IRB,10.00 to <100.00,361.599914,0.3273,0.3793,238.773441,44.255943,0.2367,103.393217,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Other,A-IRB,100.00 (Default),587.005201,1,0.7741,260.856829,433.529613,0.3512,76.279065,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Purchased receivables,A-IRB,0.00 to <0.15,2.114755,0.0007,0.3,0.088944,0.00043,,,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Purchased receivables,A-IRB,0.15 to <0.25,0.612465,0.0022,0.3,0.059733,0.000401,,,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Purchased receivables,A-IRB,0.25 to <0.50,0.749759,0.0036,0.4123,0.135442,0.001069,,,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Purchased receivables,A-IRB,0.50 to <0.75,0.167079,0.006,0.3,0.030459,0.000303,,,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Purchased receivables,A-IRB,0.75 to <2.50,0.989419,0.0162,0.3,0.272776,0.004823,,,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BBPM,Banco BPM,2025-12-31,Retail - Purchased receivables,A-IRB,100.00 (Default),0.000523,1,0.5089,0.000105,0.000258,,,0,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Corporates - Other,A-IRB,0.00 to <0.15,1852.242256,0.001,0.2959,325.064733,0.509656,0.0754,3808.422087,2.26,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Corporates - Other,A-IRB,0.15 to <0.25,3960.895321,0.0017,0.3127,974.808648,2.128305,0.0773,6668.489305,2.26,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Corporates - Other,A-IRB,0.25 to <0.50,3166.061546,0.0038,0.3018,1088.579265,3.662858,0.1021,3000.74571,2.28,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Corporates - Other,A-IRB,0.50 to <0.75,3342.890167,0.0054,0.2943,1493.726064,5.306648,0.1061,2742.917301,2.49,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Corporates - Other,A-IRB,0.75 to <2.50,9025.628138,0.0143,0.3268,5403.565798,41.145025,0.1186,5388.029725,2.29,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Corporates - Other,A-IRB,2.50 to <10.00,5124.685815,0.0455,0.3644,4724.914443,83.601916,0.1614,2176.901581,2.31,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Corporates - Other,A-IRB,10.00 to <100.00,836.320663,0.2753,0.3306,1045.634067,71.061178,0.2589,422.482533,2.75,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Corporates - Other,A-IRB,100.00 (Default),870.296514,1,0.4555,305.779712,388.783272,0.166,334.849903,2.05,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Corporates - Other,F-IRB,0.00 to <0.15,3008.499589,0.0007,0.3979,600.285417,0.910617,0.0976,6195.036264,2.24,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Corporates - Other,F-IRB,0.15 to <0.25,3558.430504,0.0017,0.396,1176.997397,2.799247,0.109,5970.813555,2.05,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Corporates - Other,F-IRB,0.25 to <0.50,2635.741488,0.0041,0.3987,1369.400063,4.304715,0.0891,3974.463252,1.89,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Corporates - Other,F-IRB,0.50 to <0.75,3547.509257,0.0052,0.3972,2105.986973,7.701365,0.1354,4070.707454,2.09,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Corporates - Other,F-IRB,0.75 to <2.50,2883.614774,0.0141,0.3727,2469.525039,15.670157,0.1546,2731.522302,2.42,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Corporates - Other,F-IRB,2.50 to <10.00,1243.670506,0.0379,0.3944,1450.972567,17.40218,0.1637,1011.131535,2.6,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Corporates - Other,F-IRB,10.00 to <100.00,102.004784,0.2801,0.39,182.243186,90.960066,0.0902,165.822063,1.56,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Corporates - Other,F-IRB,100.00 (Default),45.300391,1,0.3934,,17.820419,0.2843,51.880391,2.2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.00 to <0.15,4853.918506,0.0012,0.0644,83.122713,0.36119,0.45,11.391703,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.15 to <0.25,4361.05125,0.0017,0.0713,108.014988,0.51972,0.3537,3.263108,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.25 to <0.50,5590.865347,0.0032,0.0715,231.797651,1.255861,0.7531,11.732853,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.50 to <0.75,4488.111241,0.0056,0.0723,274.972018,1.827738,0.3613,1.267016,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.75 to <2.50,8238.112263,0.0155,0.1238,1698.655008,15.971744,0.7126,33.80244,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Secured by residential real estate,A-IRB,2.50 to <10.00,2381.08402,0.0483,0.1357,1077.607821,16.537665,0.7152,20.791379,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Secured by residential real estate,A-IRB,10.00 to <100.00,915.803221,0.2352,0.1426,686.070762,29.020636,0.733,5.113195,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Secured by residential real estate,A-IRB,100.00 (Default),415.768031,1,0.2271,82.088302,89.449645,0.7696,1.484924,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.00 to <0.15,381.533703,0.001,0.5052,12.817849,0.212521,0.481,343.795101,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.15 to <0.25,158.989469,0.002,0.516,7.4272,0.134627,0.752,69.759483,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.25 to <0.50,239.317072,0.003,0.5141,19.518077,0.381927,0.46,109.092367,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.50 to <0.75,155.757658,0.006,0.5182,19.685732,0.45345,0.752,52.997391,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.75 to <2.50,214.197071,0.016,0.517,60.512498,1.802598,0.514,69.917908,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,2.50 to <10.00,93.663288,0.05,0.5164,58.945078,2.432382,0.458,25.123477,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,10.00 to <100.00,34.993379,0.25,0.5806,52.15176,5.539592,0.367,9.008368,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,100.00 (Default),51.68979,1,0.5678,10.219546,29.349756,0.775,1.82146,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Other,A-IRB,0.00 to <0.15,1468.926243,0.0012,0.2693,106.492219,0.554551,0.08111,1817.075575,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Other,A-IRB,0.15 to <0.25,2188.066786,0.0021,0.2666,211.784808,1.390865,0.27637,1187.72326,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Other,A-IRB,0.25 to <0.50,3094.92271,0.0036,0.2701,452.544657,3.466841,0.18112,1341.700338,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Other,A-IRB,0.50 to <0.75,3188.703027,0.0065,0.2656,626.529746,6.209172,0.21932,973.467613,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Other,A-IRB,0.75 to <2.50,5538.208291,0.0157,0.2772,1664.364366,24.611644,0.19958,1578.725306,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Other,A-IRB,2.50 to <10.00,4270.784884,0.0457,0.2991,1783.580654,58.66437,0.25699,990.817812,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Other,A-IRB,10.00 to <100.00,1199.873713,0.251,0.2902,760.39435,87.608569,0.22891,313.497392,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+BPER,BPER Banca,2025-12-31,Retail - Other,A-IRB,100.00 (Default),1170.562063,1,0.5053,351.064019,576.784075,0.24651,243.942317,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Corporates - Other,A-IRB,0.00 to <0.15,4788.419493,0.0005,0.4017,474.763662,0.961628,0.4806,3502.558327,1,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Corporates - Other,A-IRB,0.15 to <0.25,0.023591,0.0016,0.3327,0.006487,0.000013,0.0502,0.188895,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Corporates - Other,A-IRB,0.25 to <0.50,5797.343076,0.0029,0.4062,1846.899505,6.76245,0.5029,2903.288739,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Corporates - Other,A-IRB,0.75 to <2.50,5310.647203,0.0108,0.4054,3013.580063,23.299344,0.5028,2210.536268,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Corporates - Other,A-IRB,2.50 to <10.00,689.84181,0.0427,0.3924,582.272275,11.554187,0.4643,287.461961,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Corporates - Other,A-IRB,10.00 to <100.00,281.014002,0.1209,0.3702,307.99674,12.400047,0.4959,102.013556,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Corporates - Other,A-IRB,100.00 (Default),200.154322,1,0.8208,178.177689,149.701511,0.062,23.640134,1,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Corporates - Other,F-IRB,0.00 to <0.15,884.714799,0.0005,0.2774,107.161442,0.122709,0.0985,896.317112,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Corporates - Other,F-IRB,0.25 to <0.50,956.571662,0.0028,0.4061,452.958353,1.100137,0.0529,706.234151,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Corporates - Other,F-IRB,0.75 to <2.50,453.306375,0.0106,0.3939,361.681261,1.90924,0.0381,321.818621,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Corporates - Other,F-IRB,2.50 to <10.00,36.217759,0.0444,0.4014,46.377104,0.645424,,16.686489,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Corporates - Other,F-IRB,10.00 to <100.00,4.540077,0.1032,0.4053,7.978025,0.189733,0.0771,19.41536,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Corporates - Other,F-IRB,100.00 (Default),0.140295,1,,,,,2.75,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.15 to <0.25,0.765314,0.0024,0.2041,0.071745,0.000375,0.0523,,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.50 to <0.75,6425.564161,0.0074,0.1792,1185.344491,8.519432,0.3512,7.952013,5,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.75 to <2.50,2447.618047,0.0165,0.1844,788.823421,7.429443,0.3757,6.841935,5,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Retail - Secured by residential real estate,A-IRB,2.50 to <10.00,435.060915,0.0703,0.1799,308.377576,5.503236,0.3726,0.393104,5,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Retail - Secured by residential real estate,A-IRB,10.00 to <100.00,132.529271,0.1613,0.1808,128.844347,3.855831,0.2392,0.100036,5,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Retail - Secured by residential real estate,A-IRB,100.00 (Default),119.913675,1,0.3322,106.134231,31.160853,0.2251,0.09502,4,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.15 to <0.25,352.025853,0.0024,0.5,21.857604,0.4224,1.5147,104.852635,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.50 to <0.75,64.206095,0.0074,0.5,9.79492,0.237563,1.3102,26.375042,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.75 to <2.50,75.688814,0.0179,0.5005,22.6986,0.676084,1.2979,30.021654,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,2.50 to <10.00,145.713777,0.0901,0.5,128.052436,6.563621,1.7594,14.75367,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,10.00 to <100.00,15.128123,0.2332,0.5002,20.851307,1.764883,1.2297,1.232882,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,100.00 (Default),48.962104,1,0.4637,47.281512,18.9155,,0.453805,1,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Retail - Other,A-IRB,0.15 to <0.25,19.678828,0.0024,0.3506,2.670518,0.016561,0.0029,585.159184,4,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Retail - Other,A-IRB,0.50 to <0.75,1062.807547,0.0074,0.2634,243.689916,2.071523,0.3305,147.695129,4,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Retail - Other,A-IRB,0.75 to <2.50,2000.074261,0.0166,0.2964,654.741146,9.818547,0.5809,548.749494,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Retail - Other,A-IRB,2.50 to <10.00,808.394161,0.0569,0.277,265.723237,12.622533,0.4366,259.142329,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Retail - Other,A-IRB,10.00 to <100.00,275.228107,0.1624,0.2718,121.841895,12.289581,0.6229,46.408033,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+CREDEM,Credem,2025-12-31,Retail - Other,A-IRB,100.00 (Default),173.943315,1,0.7043,177.909319,108.154558,0.0696,14.911383,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MB,Mediobanca,2025-12-31,Corporates - Other,F-IRB,0.00 to <0.15,13609.813,0.0007,0.386682,2771.22,3.744,0.270715,6988.652,2.5,,,"Pillar 3 report (PDF), p. 134",1.0
+MB,Mediobanca,2025-12-31,Corporates - Other,F-IRB,0.15 to <0.25,,,,,,,,,,,"Pillar 3 report (PDF), p. 134",1.0
+MB,Mediobanca,2025-12-31,Corporates - Other,F-IRB,0.25 to <0.50,1794.635,0.0048,0.346924,946.748,2.998,0.338575,758.349,2.5,,,"Pillar 3 report (PDF), p. 134",1.0
+MB,Mediobanca,2025-12-31,Corporates - Other,F-IRB,0.50 to <0.75,,,,,,,,,,,"Pillar 3 report (PDF), p. 134",1.0
+MB,Mediobanca,2025-12-31,Corporates - Other,F-IRB,0.75 to <2.50,441.346,0.01264,0.4,381.526,2.234,0.4,173.891,2.5,,,"Pillar 3 report (PDF), p. 134",1.0
+MB,Mediobanca,2025-12-31,Corporates - Other,F-IRB,2.50 to <10.00,68.888,0.0286,0.4,77.617,0.788,0.453373,107.21,2.5,,,"Pillar 3 report (PDF), p. 134",1.0
+MB,Mediobanca,2025-12-31,Corporates - Other,F-IRB,10.00 to <100.00,61.131,0.1923,0.4,128.381,4.701,0.4,0.003,2.5,,,"Pillar 3 report (PDF), p. 134",1.0
+MB,Mediobanca,2025-12-31,Corporates - Other,F-IRB,100.00 (Default),6.096,1,0.4,,2.438,,,2.5,,,"Pillar 3 report (PDF), p. 134",1.0
+MB,Mediobanca,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.00 to <0.15,3894.843,0.0005,0.25505,137.53,0.497,0.4,12.301,,,,"Pillar 3 report (PDF), p. 135",1.0
+MB,Mediobanca,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.15 to <0.25,5303.769,0.00163,0.29073,531.98,2.52,0.4,32.481,,,,"Pillar 3 report (PDF), p. 135",1.0
+MB,Mediobanca,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.25 to <0.50,1741.997,0.0043,0.29813,364.18,2.236,0.4,12.438,,,,"Pillar 3 report (PDF), p. 135",1.0
+MB,Mediobanca,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.50 to <0.75,1085.84,0.00749,0.2979,333.593,2.422,0.4,4.415,,,,"Pillar 3 report (PDF), p. 135",1.0
+MB,Mediobanca,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.75 to <2.50,,,,,,,,,,,"Pillar 3 report (PDF), p. 135",1.0
+MB,Mediobanca,2025-12-31,Retail - Secured by residential real estate,A-IRB,2.50 to <10.00,441.791,0.03263,0.27812,320.875,4.01,0.4,0.982,,,,"Pillar 3 report (PDF), p. 135",1.0
+MB,Mediobanca,2025-12-31,Retail - Secured by residential real estate,A-IRB,10.00 to <100.00,34.7,0.31716,0.25924,52.377,2.853,0.4,0.052,,,,"Pillar 3 report (PDF), p. 135",1.0
+MB,Mediobanca,2025-12-31,Retail - Secured by residential real estate,A-IRB,100.00 (Default),112.444,1,0.4638,46.166,48.458,0.4,0.144,,,,"Pillar 3 report (PDF), p. 135",1.0
+MB,Mediobanca,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.00 to <0.15,45.412,0.00102,0.60221,1.68,0.028,0.69566,65.279,,,,"Pillar 3 report (PDF), p. 136",1.0
+MB,Mediobanca,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.15 to <0.25,309.353,0.00198,0.6022,19.729,0.369,0.69896,442.578,,,,"Pillar 3 report (PDF), p. 136",1.0
+MB,Mediobanca,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.25 to <0.50,347.19,0.00327,0.59289,32.71,0.673,0.70396,467.002,,,,"Pillar 3 report (PDF), p. 136",1.0
+MB,Mediobanca,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.50 to <0.75,94.608,0.0053,0.60012,13.259,0.301,0.72741,126.442,,,,"Pillar 3 report (PDF), p. 136",1.0
+MB,Mediobanca,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.75 to <2.50,513.238,0.01304,0.60058,142.71,4.026,0.68369,544.611,,,,"Pillar 3 report (PDF), p. 136",1.0
+MB,Mediobanca,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,2.50 to <10.00,630.201,0.04928,0.59762,444.488,18.529,0.76534,293.338,,,,"Pillar 3 report (PDF), p. 136",1.0
+MB,Mediobanca,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,10.00 to <100.00,294.112,0.19835,0.57238,378.709,33.14,0.8036,85.855,,,,"Pillar 3 report (PDF), p. 136",1.0
+MB,Mediobanca,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,100.00 (Default),24.064,1,0.50805,21.093,10.545,,,,,,"Pillar 3 report (PDF), p. 136",1.0
+MB,Mediobanca,2025-12-31,Retail - Other,A-IRB,0.00 to <0.15,25.373,0.000657,0.331859,1.741,0.007,0.666957,0.387,,,,"Pillar 3 report (PDF), p. 137",1.0
+MB,Mediobanca,2025-12-31,Retail - Other,A-IRB,0.15 to <0.25,174.967,0.00194,0.535104,37.273,0.184,0.995613,7.197,,,,"Pillar 3 report (PDF), p. 137",1.0
+MB,Mediobanca,2025-12-31,Retail - Other,A-IRB,0.25 to <0.50,426.201,0.00329,0.531059,124.727,0.741,0.982386,11.273,,,,"Pillar 3 report (PDF), p. 137",1.0
+MB,Mediobanca,2025-12-31,Retail - Other,A-IRB,0.50 to <0.75,603.408,0.005327,0.507103,222.986,1.624,0.99754,8.439,,,,"Pillar 3 report (PDF), p. 137",1.0
+MB,Mediobanca,2025-12-31,Retail - Other,A-IRB,0.75 to <2.50,4460.594,0.01291,0.50945,2470.474,29.412,0.9955,29.182,,,,"Pillar 3 report (PDF), p. 137",1.0
+MB,Mediobanca,2025-12-31,Retail - Other,A-IRB,2.50 to <10.00,5817.178,0.046084,0.537982,4541.301,145.509,0.99628,27.836,,,,"Pillar 3 report (PDF), p. 137",1.0
+MB,Mediobanca,2025-12-31,Retail - Other,A-IRB,10.00 to <100.00,1785.716,0.217386,0.510056,1781.747,192.04,0.99213,9.366,,,,"Pillar 3 report (PDF), p. 137",1.0
+MB,Mediobanca,2025-12-31,Retail - Other,A-IRB,100.00 (Default),736.521,1,0.523161,182.76,373.057,1,0.059,,,,"Pillar 3 report (PDF), p. 137",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Corporates - Other,A-IRB,0.00 to <0.15,160.158626,0.0007,0.40365,24.235202,0.045254,0.14528,551.623956,1,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Corporates - Other,A-IRB,0.15 to <0.25,443.780734,0.00192,0.37141,128.210052,0.316987,0.19398,762.633671,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Corporates - Other,A-IRB,0.25 to <0.50,2232.877759,0.00413,0.34863,915.472958,3.206536,0.15863,2438.349835,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Corporates - Other,A-IRB,0.50 to <0.75,191.11453,0.00646,0.29708,74.384692,0.36325,0.3323,42.269496,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Corporates - Other,A-IRB,0.75 to <2.50,7318.307733,0.01291,0.33831,4559.249256,31.278082,0.14822,4449.631371,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Corporates - Other,A-IRB,2.50 to <10.00,3294.454864,0.04189,0.33539,2791.382775,45.745626,0.15297,1175.833163,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Corporates - Other,A-IRB,10.00 to <100.00,513.646868,0.19769,0.33838,788.42334,34.371389,0.24883,145.558328,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Corporates - Other,A-IRB,100.00 (Default),1111.587028,1,0.46439,551.579325,523.905795,0.279,323.945293,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Corporates - Other,F-IRB,0.00 to <0.15,14047.855144,0.00069,0.38709,2854.348744,3.8333,0.25567,8244.45253,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Corporates - Other,F-IRB,0.15 to <0.25,18.489366,0.0019,0.39912,7.540633,0.014039,0.15267,107.292677,3,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Corporates - Other,F-IRB,0.25 to <0.50,5148.521098,0.00401,0.37119,2602.642265,7.615883,0.21077,5610.205781,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Corporates - Other,F-IRB,0.50 to <0.75,1259.176027,0.006,0.38687,806.436941,2.922811,0.15567,1208.774645,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Corporates - Other,F-IRB,0.75 to <2.50,1107.060371,0.01611,0.38883,960.389251,6.906838,0.1705,685.984333,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Corporates - Other,F-IRB,2.50 to <10.00,881.161051,0.04393,0.37499,1024.570492,14.707931,0.25898,552.707421,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Corporates - Other,F-IRB,10.00 to <100.00,62.87204,0.19056,0.39888,131.226942,4.782555,0.17313,2.256279,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Corporates - Other,F-IRB,100.00 (Default),171.069681,1,0.37657,,64.418382,0.34664,107.513465,2,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.00 to <0.15,4160.726146,0.00053,0.24943,147.760225,0.536709,0.4,12.300749,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.15 to <0.25,8596.700777,0.00166,0.24547,744.050715,3.485598,0.39649,32.768501,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.25 to <0.50,20400.441023,0.00363,0.18237,2409.956929,13.635225,0.39776,12.50789,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.50 to <0.75,1202.637864,0.00742,0.28664,350.016807,2.565272,0.39681,4.450752,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.75 to <2.50,4282.08234,0.01466,0.16743,1143.260418,10.685535,,0.168302,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Secured by residential real estate,A-IRB,2.50 to <10.00,1910.152289,0.04812,0.19621,1141.118356,17.166941,0.35165,1.1522,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Secured by residential real estate,A-IRB,10.00 to <100.00,345.250214,0.22024,0.17793,340.651829,13.753972,0.15676,0.149548,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Secured by residential real estate,A-IRB,100.00 (Default),804.214801,1,0.27781,326.192271,227.794498,0.30819,0.1869,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.00 to <0.15,58.968768,0.00104,0.58017,2.145641,0.035509,0.6349,71.566448,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.15 to <0.25,314.913204,0.00197,0.6004,20.00204,0.373914,0.69857,442.824882,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.25 to <0.50,362.927522,0.00328,0.58889,34.107076,0.700731,0.70285,467.74294,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.50 to <0.75,99.498986,0.00529,0.59546,13.838564,0.313077,0.72537,126.798146,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.75 to <2.50,746.00769,0.01179,0.57164,186.334905,5.094508,0.68024,547.385288,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,2.50 to <10.00,650.9628,0.04928,0.59459,457.410377,19.042171,0.7552,297.286623,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,10.00 to <100.00,296.492756,0.19874,0.57184,381.983996,33.4388,0.79522,86.760186,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,100.00 (Default),26.240041,1,0.50784,23.486314,11.644618,,0.477708,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Other,A-IRB,0.00 to <0.15,209.726898,0.00104,0.43008,24.486465,0.096136,0.53722,321.526037,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Other,A-IRB,0.15 to <0.25,363.637989,0.00182,0.41779,56.382685,0.283011,0.09475,919.096228,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Other,A-IRB,0.25 to <0.50,1717.649382,0.0037,0.38405,355.795092,2.42116,0.1281,2867.815742,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Other,A-IRB,0.50 to <0.75,1226.355863,0.00576,0.42263,369.291854,2.925293,0.27899,726.794846,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Other,A-IRB,0.75 to <2.50,8110.040639,0.01385,0.43633,3688.681466,48.222364,0.19738,2947.031553,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Other,A-IRB,2.50 to <10.00,8359.842261,0.04684,0.48384,5736.613005,189.873049,0.22569,953.751504,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Other,A-IRB,10.00 to <100.00,2124.838541,0.2137,0.48305,1993.052698,214.65775,0.34121,71.822698,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+MPS,Monte dei Paschi di Siena,2025-12-31,Retail - Other,A-IRB,100.00 (Default),1518.421664,1,0.53903,528.319729,812.369891,0.19301,118.24375,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Corporates - Other,A-IRB,0.15 to <0.25,540.446127,0.0021,0.3402926,148.533364,0.386196,0.13014077,998.694763,2.5226053,ccf,13.014077,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Corporates - Other,A-IRB,0.25 to <0.50,70.741489,0.0033,0.3107917,20.931663,0.072561,0.364637013,34.510222,3.1981883,ccf,36.4637013,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Corporates - Other,A-IRB,0.50 to <0.75,790.098658,0.0065,0.3488298,396.645534,1.791752,0.125997135,975.416604,2.3874273,ccf,12.5997135,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Corporates - Other,A-IRB,0.75 to <2.50,1139.391786,0.0160652,0.3439173,803.482621,6.30222,0.205113214,691.084747,3.2346312,ccf,20.5113214,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Corporates - Other,A-IRB,2.50 to <10.00,509.126627,0.0372611,0.3462504,420.487414,6.670667,0.225996208,267.284784,2.2697909,ccf,22.5996208,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Corporates - Other,A-IRB,10.00 to <100.00,105.987995,0.1868318,0.363889,154.020642,7.108065,0.132091118,64.531483,2.3160464,ccf,13.2091118,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Corporates - Other,A-IRB,100.00 (Default),72.885407,1,0.7046654,74.39175,45.408228,0.04681,9.387378,2.1038209,ccf,4.681,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Corporates - Other,F-IRB,0.15 to <0.25,98.579703,0.0021,0.3998118,39.476796,0.082768,0.22636,297.111917,2.5,ccf,22.636,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Corporates - Other,F-IRB,0.25 to <0.50,0.146593,0.0033,0.4,0.07436,0.000194,0,,2.5,ccf,0,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Corporates - Other,F-IRB,0.50 to <0.75,88.328293,0.0065,0.4,61.293026,0.229654,0.04384,229.86194,2.5,ccf,4.384,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Corporates - Other,F-IRB,0.75 to <2.50,84.767944,0.0145268,0.402073,79.732041,0.494973,0.069950283,162.761284,2.5,ccf,6.9950283,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Corporates - Other,F-IRB,2.50 to <10.00,16.501857,0.0332038,0.3924695,18.955863,0.215565,0.014006843,16.739797,2.5,ccf,1.4006843,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Corporates - Other,F-IRB,10.00 to <100.00,5.026469,0.1742091,0.4,10.098135,0.350274,,1.628769,2.5,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Corporates - Other,F-IRB,100.00 (Default),1.363211,1,0.3513439,,0.478957,0.4,0.000001,2.5,ccf,40,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.00 to <0.15,265.339388,0.00085,0.10427,5.776136,0.023491,,0.036339,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.15 to <0.25,639.095524,0.0017,0.10455,23.74826,0.113592,0.46861,0.467282,,ccf,46.861,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.25 to <0.50,556.382864,0.0033,0.10695,34.481621,0.196363,,0.016871,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.50 to <0.75,482.06506,0.0073,0.10493,51.271009,0.369243,0.08107,0.310171,,ccf,8.107,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.75 to <2.50,174.630383,0.0198,0.10631,36.055548,0.367597,,0.171607,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Secured by residential real estate,A-IRB,2.50 to <10.00,61.931669,0.0518,0.10509,21.831716,0.337134,,0.222968,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Secured by residential real estate,A-IRB,10.00 to <100.00,40.690728,0.18058,0.11834,24.762972,0.871513,0.0129,2.350739,,ccf,1.29,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Secured by residential real estate,A-IRB,100.00 (Default),23.529323,1,0.2653,10.157239,5.429674,,0.000145,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.00 to <0.15,5.818272,0.001,0.51765,0.181283,0.003011,0.11895,4.298844,,ccf,11.895,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.15 to <0.25,4.675299,0.0017,0.51387,0.224347,0.004084,0.12274,2.437206,,ccf,12.274,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.25 to <0.50,2.692318,0.0033,0.51711,0.222978,0.004594,0.14131,1.280389,,ccf,14.131,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.50 to <0.75,10.973406,0.0073,0.50814,1.674278,0.040705,0.10975,2.239546,,ccf,10.975,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,0.75 to <2.50,12.930303,0.0198,0.50311,4.150696,0.128807,0.10133,1.031267,,ccf,10.133,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,2.50 to <10.00,18.893127,0.0518,0.5039,11.853595,0.493151,0.07778,0.905111,,ccf,7.778,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,10.00 to <100.00,12.775645,0.1616,0.53264,15.453998,1.131559,0.0073,4.301783,,ccf,0.73,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Qualifying revolving (QRRE),A-IRB,100.00 (Default),1.919665,1,1.12115,1.990938,1.992962,,0.382252,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Other,A-IRB,0.00 to <0.15,382.911585,0.0008177,0.2525052,19.750525,0.078285,0.342319085,179.702077,,ccf,34.2319085,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Other,A-IRB,0.15 to <0.25,400.496054,0.001787,0.2797864,37.786146,0.202078,0.333838382,181.528841,,ccf,33.3838382,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Other,A-IRB,0.25 to <0.50,478.621007,0.0033,0.3079871,69.973364,0.486467,0.353957765,214.437484,,ccf,35.3957765,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Other,A-IRB,0.50 to <0.75,523.294244,0.0070737,0.2923416,118.094424,1.074716,0.397808846,173.483923,,ccf,39.7808846,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Other,A-IRB,0.75 to <2.50,653.742533,0.0165849,0.3163038,206.743724,3.376675,0.358617193,235.04456,,ccf,35.8617193,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Other,A-IRB,2.50 to <10.00,265.794959,0.0460091,0.3148947,102.144836,3.837402,0.304306477,97.41747,,ccf,30.4306477,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Other,A-IRB,10.00 to <100.00,122.968376,0.1746144,0.3911598,60.827319,8.021448,0.102973971,73.37588,,ccf,10.2973971,"EBA Pillar 3 Data Hub, XBRL",1.0
+SELLA,Banca Sella,2025-12-31,Retail - Other,A-IRB,100.00 (Default),144.360538,1,0.7593991,118.794467,100.120402,0.283569836,4.256532,,ccf,28.3569836,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Other,A-IRB,0.00 to <0.15,567.406376,0.0014,0.3762751,129.402972,0.29547,0.15155264,736.633345,3.03,ccf,15.155264,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Other,A-IRB,0.25 to <0.50,372.111321,0.0045184,0.3649502,159.150672,0.614647,0.172281418,319.274169,3.42,ccf,17.2281418,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Other,A-IRB,0.75 to <2.50,600.838166,0.0143453,0.3412517,380.226281,2.926795,0.201691208,276.742846,4.15,ccf,20.1691208,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Other,A-IRB,2.50 to <10.00,225.138304,0.0474748,0.3142415,176.106694,3.372278,0.241347894,52.880775,5.41,ccf,24.1347894,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Other,A-IRB,10.00 to <100.00,36.128659,0.1536025,0.3181913,40.569342,1.776384,0.227998684,7.953968,5.52,ccf,22.7998684,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Other,A-IRB,100.00 (Default),94.097962,1,0.7302513,31.049201,66.231416,0.28183582,11.406986,3.18,ccf,28.183582,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Purchased receivables,A-IRB,0.00 to <0.15,135.506516,0.0014515,0.4042555,24.168074,0.078001,,,0.08,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Purchased receivables,A-IRB,0.25 to <0.50,120.915017,0.0045933,0.4062765,45.663418,0.225617,,,0.08,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Purchased receivables,A-IRB,0.75 to <2.50,102.903415,0.0129035,0.4065962,61.444554,0.538607,,,0.09,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Purchased receivables,A-IRB,2.50 to <10.00,15.023365,0.0464422,0.4099982,14.327925,0.28661,,,0.05,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Purchased receivables,A-IRB,10.00 to <100.00,2.012734,0.1615244,0.399102,3.222514,0.130044,,,0.06,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Purchased receivables,A-IRB,100.00 (Default),2.145239,1,0.6230742,0.755836,1.276165,,,0.06,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Other,F-IRB,0.00 to <0.15,195.506151,0.0013863,0.3853873,59.566478,0.103363,0.092861687,141.86976,3.27,ccf,9.2861687,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Other,F-IRB,0.25 to <0.50,126.658966,0.0046,0.3613972,68.148384,0.210563,0.180278608,146.34656,2.58,ccf,18.0278608,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Other,F-IRB,0.75 to <2.50,77.567308,0.0133721,0.3658271,60.646027,0.354368,0.096328595,46.929903,3.65,ccf,9.6328595,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Other,F-IRB,2.50 to <10.00,11.635423,0.0525791,0.3084177,12.43195,0.202978,0.064531946,3.731191,5.21,ccf,6.4531946,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Other,F-IRB,10.00 to <100.00,0.000388,0.2096,0.4,0.000829,0.000033,,,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Other,F-IRB,100.00 (Default),2.144415,1,0.4,,0.857766,,0.04991,0.23,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Purchased receivables,F-IRB,0.00 to <0.15,38.897563,0.0014166,0.4,12.416972,0.021701,,,0.09,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Purchased receivables,F-IRB,0.25 to <0.50,45.560442,0.0046,0.4,27.132154,0.083831,,,0.1,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Purchased receivables,F-IRB,0.75 to <2.50,16.205799,0.0117968,0.4,13.624133,0.076339,,,0.07,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Corporates - Purchased receivables,F-IRB,2.50 to <10.00,1.11201,0.0533112,0.4,1.509306,0.023719,,,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.00 to <0.15,7.690283,0.0005,0.2279107,0.242659,0.000877,0.4,0.145,,ccf,40,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.15 to <0.25,418.105376,0.0016,0.2102455,30.530391,0.144916,0.521673185,0.571333,,ccf,52.1673185,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.25 to <0.50,747.487027,0.0036801,0.207282,97.603712,0.576018,0.4,1.513131,,ccf,40,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.50 to <0.75,370.00156,0.0064,0.2001807,68.780138,0.475972,0.4,0.674,,ccf,40,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Secured by residential real estate,A-IRB,0.75 to <2.50,899.327046,0.0120197,0.2159951,274.933546,2.344358,0.4,3.85735,,ccf,40,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Secured by residential real estate,A-IRB,2.50 to <10.00,516.053039,0.0325917,0.2181418,287.854694,3.659538,0.399978429,1.982936,,ccf,39.9978429,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Secured by residential real estate,A-IRB,10.00 to <100.00,26.80891,0.160872,0.2156948,29.894159,0.930176,0.4,0.001165,,ccf,40,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Secured by residential real estate,A-IRB,100.00 (Default),36.612818,1,0.3536939,30.500095,10.50977,,,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Other,A-IRB,0.00 to <0.15,167.061646,0.0014231,0.3875715,15.66304,0.090865,0.130245321,532.206534,,ccf,13.0245321,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Other,A-IRB,0.15 to <0.25,83.795571,0.0016,0.2600077,7.726074,0.035928,0.933039845,32.160554,,ccf,93.3039845,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Other,A-IRB,0.25 to <0.50,473.464578,0.003711,0.3493847,80.20118,0.62083,0.204999413,532.682822,,ccf,20.4999413,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Other,A-IRB,0.50 to <0.75,39.335958,0.0064,0.2413791,7.819263,0.061018,0.858721992,7.9466,,ccf,85.8721992,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Other,A-IRB,0.75 to <2.50,718.990392,0.0124382,0.3455156,210.352637,3.090166,0.213868552,480.630856,,ccf,21.3868552,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Other,A-IRB,2.50 to <10.00,413.111816,0.0417161,0.3360424,164.068412,5.760018,0.33533384,168.866541,,ccf,33.533384,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Other,A-IRB,10.00 to <100.00,60.570081,0.1552619,0.3521831,33.041163,3.377099,0.292423253,11.105734,,ccf,29.2423253,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Other,A-IRB,100.00 (Default),81.537924,1,0.6605327,40.002487,50.658241,0.041931225,21.367493,,ccf,4.1931225,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Purchased receivables,A-IRB,0.00 to <0.15,28.38843,0.001456,0.40859,2.832525,0.016559,,,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Purchased receivables,A-IRB,0.25 to <0.50,61.570958,0.0040149,0.4105389,12.098111,0.101569,,,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Purchased receivables,A-IRB,0.75 to <2.50,104.71229,0.0137951,0.4153809,36.265862,0.597548,,,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Purchased receivables,A-IRB,2.50 to <10.00,34.437009,0.041957,0.4218371,15.946873,0.608732,,,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Purchased receivables,A-IRB,10.00 to <100.00,5.050742,0.1545436,0.424679,3.191859,0.329873,,,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
+DESIO,Banco Desio,2025-12-31,Retail - Purchased receivables,A-IRB,100.00 (Default),2.286516,1,0.6118891,0.857832,1.330496,,,,,,"EBA Pillar 3 Data Hub, XBRL",1.0
